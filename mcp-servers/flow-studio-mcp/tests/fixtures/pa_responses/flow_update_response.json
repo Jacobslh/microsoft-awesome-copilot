@@ -1,0 +1,17 @@
+{
+  "name": "0757041a-8ef2-cf74-ef06-06881916f371",
+  "id": "/providers/Microsoft.ProcessSimple/environments/Default-tenant/flows/0757041a-8ef2-cf74-ef06-06881916f371",
+  "type": "Microsoft.ProcessSimple/environments/flows",
+  "properties": {
+    "displayName": "My Existing Flow",
+    "state": "Started",
+    "createdTime": "2023-08-18T01:18:17Z",
+    "lastModifiedTime": "2026-05-18T10:30:00Z",
+    "definition": {
+      "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+      "triggers": {"Recurrence": {"type": "Recurrence", "recurrence": {"frequency": "Day", "interval": 1}}},
+      "actions": {"Compose": {"type": "Compose", "inputs": "hello"}}
+    },
+    "connectionReferences": {}
+  }
+}

@@ -1,0 +1,55 @@
+[project]
+name = "flow-studio-mcp"
+version = "0.1.0"
+description = "In-house MCP server for Microsoft Power Automate. Drop-in replacement for the Flow Studio hosted MCP (https://mcp.flowstudio.app) that talks directly to the Power Automate REST API with the user's own Azure AD identity."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Internal" }]
+keywords = ["mcp", "power-automate", "flow-studio", "microsoft", "azure"]
+
+dependencies = [
+    "mcp[cli]>=1.2.0",
+    "httpx>=0.27.0",
+    "azure-identity>=1.19.0",
+    "msal>=1.31.0",
+    "msal-extensions>=1.2.0",
+    "keyring>=25.0.0",
+    "pydantic>=2.7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+    "respx>=0.21.0",
+    "ruff>=0.6.0",
+    "mypy>=1.11.0",
+]
+
+[project.scripts]
+flow-studio-mcp = "flow_studio_mcp.__main__:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/flow_studio_mcp"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "RUF"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+ignore_missing_imports = true
