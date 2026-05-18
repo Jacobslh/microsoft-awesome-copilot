@@ -1,0 +1,52 @@
+{
+  "value": [
+    {
+      "name": "Compose_WeekEnd",
+      "id": "/providers/Microsoft.ProcessSimple/.../actions/Compose_WeekEnd",
+      "type": "Microsoft.ProcessSimple/environments/flows/runs/actions",
+      "properties": {
+        "status": "Succeeded",
+        "startTime": "2026-02-25T06:13:50Z",
+        "endTime": "2026-02-25T06:13:51Z",
+        "inputs": "Mon, 25 Feb 2026",
+        "outputs": "Mon, 25 Feb 2026"
+      }
+    },
+    {
+      "name": "HTTP_find_AD_User_by_Name",
+      "id": "/providers/Microsoft.ProcessSimple/.../actions/HTTP_find_AD_User_by_Name",
+      "type": "Microsoft.ProcessSimple/environments/flows/runs/actions",
+      "properties": {
+        "status": "Failed",
+        "startTime": "2026-02-25T06:14:01Z",
+        "endTime": "2026-02-25T06:14:05Z",
+        "code": "NotSpecified",
+        "error": {"code": "NotSpecified", "message": "Function arguments resolved to null."},
+        "inputs": {"method": "GET", "uri": "https://graph.microsoft.com/v1.0/users"},
+        "outputs": null
+      }
+    },
+    {
+      "name": "Scope_prepare_workers",
+      "id": "/providers/Microsoft.ProcessSimple/.../actions/Scope_prepare_workers",
+      "type": "Microsoft.ProcessSimple/environments/flows/runs/actions",
+      "properties": {
+        "status": "Failed",
+        "startTime": "2026-02-25T06:13:52Z",
+        "endTime": "2026-02-25T06:15:24Z",
+        "code": "ActionFailed",
+        "error": {"code": "ActionFailed", "message": "An action failed. No dependent actions succeeded."}
+      }
+    },
+    {
+      "name": "Apply_to_each",
+      "id": "/providers/Microsoft.ProcessSimple/.../actions/Apply_to_each",
+      "type": "Microsoft.ProcessSimple/environments/flows/runs/actions",
+      "properties": {
+        "status": "Skipped",
+        "startTime": "2026-02-25T06:15:24Z",
+        "endTime": "2026-02-25T06:15:24Z"
+      }
+    }
+  ]
+}

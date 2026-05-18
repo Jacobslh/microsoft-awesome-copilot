@@ -1,0 +1,17 @@
+{
+  "name": "abcdef12-3456-7890-abcd-ef1234567890",
+  "id": "/providers/Microsoft.ProcessSimple/environments/Default-tenant/flows/abcdef12-3456-7890-abcd-ef1234567890",
+  "type": "Microsoft.ProcessSimple/environments/flows",
+  "properties": {
+    "displayName": "Brand New Flow",
+    "state": "Started",
+    "createdTime": "2026-05-18T10:00:00Z",
+    "lastModifiedTime": "2026-05-18T10:00:00Z",
+    "definition": {
+      "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+      "triggers": {"manual": {"type": "Request", "kind": "Http", "inputs": {"schema": {}}}},
+      "actions": {}
+    },
+    "connectionReferences": {}
+  }
+}

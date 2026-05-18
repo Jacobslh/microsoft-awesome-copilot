@@ -1,0 +1,28 @@
+{
+  "value": [
+    {
+      "name": "shared-office365-9f9d2c8e-55f1-49c9-9f9c-1c45d1fbbdce",
+      "id": "/providers/Microsoft.PowerApps/apis/shared_office365/connections/shared-office365-9f9d2c8e-55f1-49c9-9f9c-1c45d1fbbdce",
+      "type": "Microsoft.PowerApps/connections",
+      "properties": {
+        "displayName": "user@contoso.com",
+        "apiId": "/providers/Microsoft.PowerApps/apis/shared_office365",
+        "createdBy": {"displayName": "User Name", "id": "aad-id-1"},
+        "createdTime": "2024-03-12T21:23:55.206815Z",
+        "statuses": [{"status": "Connected"}]
+      }
+    },
+    {
+      "name": "shared-sharepointonline-aabbccdd-eeff-0011-2233-445566778899",
+      "id": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline/connections/shared-sharepointonline-aabbccdd-eeff-0011-2233-445566778899",
+      "type": "Microsoft.PowerApps/connections",
+      "properties": {
+        "displayName": "user@contoso.com",
+        "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline",
+        "createdBy": {"displayName": "User Name", "id": "aad-id-1"},
+        "createdTime": "2024-04-01T12:00:00Z",
+        "statuses": [{"status": "Connected"}]
+      }
+    }
+  ]
+}

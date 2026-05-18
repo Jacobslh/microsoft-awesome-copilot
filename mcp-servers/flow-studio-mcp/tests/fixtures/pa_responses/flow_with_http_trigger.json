@@ -1,0 +1,51 @@
+{
+  "name": "0757041a-8ef2-cf74-ef06-06881916f371",
+  "id": "/providers/Microsoft.ProcessSimple/environments/Default-tenant/flows/0757041a-8ef2-cf74-ef06-06881916f371",
+  "type": "Microsoft.ProcessSimple/environments/flows",
+  "properties": {
+    "displayName": "Echo HTTP Flow",
+    "state": "Started",
+    "createdTime": "2023-08-18T01:18:17Z",
+    "lastModifiedTime": "2023-08-18T12:47:42Z",
+    "creator": {"objectId": "aad-object-id-1"},
+    "definition": {
+      "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+      "triggers": {
+        "manual": {
+          "type": "Request",
+          "kind": "Http",
+          "inputs": {
+            "method": "POST",
+            "relativePath": "/echo",
+            "headers": {"X-Test": "1"},
+            "schema": {
+              "type": "object",
+              "properties": {
+                "name": {"type": "string"},
+                "value": {"type": "integer"}
+              },
+              "required": ["name"]
+            }
+          }
+        }
+      },
+      "actions": {
+        "Response": {
+          "type": "Response",
+          "inputs": {
+            "statusCode": 200,
+            "body": "@triggerBody()",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "name": {"type": "string"},
+                "value": {"type": "integer"}
+              }
+            }
+          }
+        }
+      }
+    },
+    "connectionReferences": {}
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "manifest_version": "0.2",
+  "name": "flow-studio-mcp",
+  "display_name": "Flow Studio MCP (In-House)",
+  "version": "0.1.0",
+  "description": "Drop-in replacement for the Flow Studio Power Automate MCP. Runs locally, authenticates with the user's own Microsoft work account, talks directly to the Power Automate REST API — no third-party SaaS.",
+  "long_description": "Implements the 14 Live Tools documented at flowstudio-power-automate-mcp/SKILL.md with identical names and response shapes, so existing skills and helpers keep working unchanged.\n\nAuthenticates via MSAL interactive browser flow on first run and caches the token at ~/.flow-studio-mcp/. No tenant data ever leaves the user's machine.",
+  "author": {
+    "name": "Internal",
+    "email": "internal@example.com"
+  },
+  "homepage": "https://github.com/jacobslh/microsoft-awesome-copilot/tree/main/mcp-servers/flow-studio-mcp",
+  "license": "MIT",
+  "icon": "icon.png",
+  "keywords": ["power-automate", "microsoft", "flow-studio", "azure", "mcp"],
+  "server": {
+    "type": "python",
+    "entry_point": "src/flow_studio_mcp/__main__.py",
+    "mcp_config": {
+      "command": "python",
+      "args": ["-m", "flow_studio_mcp"],
+      "env": {
+        "FLOW_STUDIO_TENANT_ID": "${user_config.tenant_id}",
+        "FLOW_STUDIO_CLIENT_ID": "${user_config.client_id}"
+      }
+    }
+  },
+  "user_config": {
+    "tenant_id": {
+      "type": "string",
+      "title": "Azure AD tenant ID",
+      "description": "Your Microsoft work-account tenant ID (GUID) or 'organizations' for multi-tenant. Find at https://portal.azure.com → Entra → Overview.",
+      "required": true,
+      "default": "organizations"
+    },
+    "client_id": {
+      "type": "string",
+      "title": "Azure AD client ID",
+      "description": "Public AAD client used for delegated Power Automate access. The default (1950a258-227b-4e31-a9cf-717495945fc2) is the well-known Microsoft Power Platform CLI client, pre-consented in most tenants.",
+      "required": false,
+      "default": "1950a258-227b-4e31-a9cf-717495945fc2"
+    }
+  },
+  "compatibility": {
+    "platforms": ["darwin", "linux", "win32"],
+    "runtimes": {
+      "python": ">=3.11"
+    }
+  },
+  "tools_generated": true
+}

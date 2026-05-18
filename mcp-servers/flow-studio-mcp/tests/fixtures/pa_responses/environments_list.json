@@ -1,0 +1,42 @@
+{
+  "value": [
+    {
+      "name": "Default-26e65220-5561-46ef-9783-ce5f20489241",
+      "id": "/providers/Microsoft.ProcessSimple/environments/Default-26e65220-5561-46ef-9783-ce5f20489241",
+      "type": "Microsoft.ProcessSimple/environments",
+      "properties": {
+        "displayName": "FlowStudio (default)",
+        "createdTime": "2023-08-18T00:41:05Z",
+        "environmentSku": "Production",
+        "location": "australia",
+        "states": {
+          "management": {"id": "Enabled"},
+          "runtime": {"id": "Enabled"}
+        },
+        "isDefault": true,
+        "permissions": {"isAdmin": true, "isMember": true},
+        "runtimeEndpoints": {
+          "microsoft.Flow": "https://australia.api.flow.microsoft.com",
+          "microsoft.PowerApps": "https://australia.api.powerapps.com"
+        }
+      }
+    },
+    {
+      "name": "12345678-1234-1234-1234-123456789012",
+      "id": "/providers/Microsoft.ProcessSimple/environments/12345678-1234-1234-1234-123456789012",
+      "type": "Microsoft.ProcessSimple/environments",
+      "properties": {
+        "displayName": "Production",
+        "createdTime": "2024-01-15T10:00:00Z",
+        "environmentSku": "Production",
+        "location": "unitedstates",
+        "states": {"management": {"id": "Enabled"}},
+        "isDefault": false,
+        "permissions": {"isAdmin": false, "isMember": true},
+        "runtimeEndpoints": {
+          "microsoft.Flow": "https://unitedstates.api.flow.microsoft.com"
+        }
+      }
+    }
+  ]
+}

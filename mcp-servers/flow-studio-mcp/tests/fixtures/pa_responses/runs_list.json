@@ -1,0 +1,27 @@
+{
+  "value": [
+    {
+      "name": "08584296068667933411438594643CU15",
+      "id": "/providers/Microsoft.ProcessSimple/environments/x/flows/y/runs/08584296068667933411438594643CU15",
+      "type": "Microsoft.ProcessSimple/environments/flows/runs",
+      "properties": {
+        "status": "Failed",
+        "startTime": "2026-02-25T06:13:38.6910688Z",
+        "endTime": "2026-02-25T06:15:24.1995008Z",
+        "trigger": {"name": "manual", "outputsLink": {}},
+        "error": {"code": "ActionFailed", "message": "An action failed. No dependent actions succeeded."}
+      }
+    },
+    {
+      "name": "08584296028664130474944675379CU26",
+      "id": "/providers/Microsoft.ProcessSimple/environments/x/flows/y/runs/08584296028664130474944675379CU26",
+      "type": "Microsoft.ProcessSimple/environments/flows/runs",
+      "properties": {
+        "status": "Succeeded",
+        "startTime": "2026-02-25T05:45:12.0000000Z",
+        "endTime": "2026-02-25T05:45:34.1234567Z",
+        "trigger": {"name": "Recurrence"}
+      }
+    }
+  ]
+}
